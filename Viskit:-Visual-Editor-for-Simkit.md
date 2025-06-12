@@ -1,6 +1,6 @@
 Now available:
 
-* Viskit: Visual Editor for Simkit
+* **Viskit: Visual Editor for Simkit**
 * Don Brutzman and Terry Norbraten
 * [Video demonstration](https://savage.nps.edu/videos/Viskit-demo-video-20250609.mp4) and
   [presentation](https://github.com/open-dis/viskit/blob/master/documentation/presentations/ViskitOverviewPresentation.pdf)
