@@ -20,4 +20,5 @@ Future work includes an executable jar distribution and demonstration of DIS-awa
 
 All feedback always welcome.  Have fun with Viskit! 🙂
 
-![image](https://github.com/user-attachments/assets/cffa8b01-32da-4e46-9a3d-4de2a8b78a29)
+
+[![image](https://github.com/user-attachments/assets/cffa8b01-32da-4e46-9a3d-4de2a8b78a29)](https://savage.nps.edu/videos/Viskit-demo-video-20250609.mp4)
