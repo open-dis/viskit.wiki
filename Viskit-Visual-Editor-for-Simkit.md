@@ -14,7 +14,7 @@ Current release includes a thorough refactoring of the underlying Viskit source 
 
 Primary credit and many thanks go to Dr. Arnie Buss for his fundamental work on Simkit.  I'll say it again:  the Simkit modeling & simulation methodology has arbitrarily powerful representational power.
 
-Future work includes an executable jar distribution and demonstration of DIS-aware networked models using the opendis7-java networking library.
+Future work includes an executable jar distribution and demonstration of DIS-aware networked models using the [opendis7-java](https://github.com/open-dis/opendis7-java/blob/master/README.md) networking library.
 
 All feedback always welcome.  Have fun with Viskit! 🙂
 
