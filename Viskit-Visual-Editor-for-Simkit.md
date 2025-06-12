@@ -14,7 +14,7 @@ Current release includes a thorough refactoring of the underlying Viskit source 
 
 * Open-source efforts are ongoing.
 
-Primary credit and many thanks go to Dr. Arnie Buss for his fundamental work on Simkit.  I'll say it again:  I believe that this modeling & simulation methodology has arbitrarily powerful representational power.
+Primary credit and many thanks go to Dr. Arnie Buss for his fundamental work on Simkit.  I'll say it again:  the Simkit modeling & simulation methodology has arbitrarily powerful representational power.
 
 Future work includes an executable jar distribution and demonstration of DIS-aware networked models using the opendis7-java networking library.
 
